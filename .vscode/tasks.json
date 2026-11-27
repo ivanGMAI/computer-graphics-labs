@@ -1,0 +1,15 @@
+{
+    // F5 (через пользовательские сочетания клавиш) и Ctrl+Shift+B: собрать и запустить лабу открытого файла, без отладки.
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "Запустить лабу открытого файла",
+            "type": "shell",
+            "command": "./run.sh \"${relativeFile}\"",
+            "options": { "cwd": "${workspaceFolder}" },
+            "group": { "kind": "build", "isDefault": true },
+            "presentation": { "reveal": "always", "panel": "dedicated", "clear": true },
+            "problemMatcher": []
+        }
+    ]
+}

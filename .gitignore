@@ -1,0 +1,16 @@
+# Сборка и локальные файлы
+build-*/
+shaders/*.spv
+**/shaders/*.spv
+imgui.ini
+*:Zone.Identifier
+
+# Локальные копии сторонних библиотек (CMake скачивает их сам)
+deps/
+
+# Отчёты и шаблоны отправляются отдельно
+*.docx
+/*.pdf
+/templates/
+/reports/
+lab1/reports/
